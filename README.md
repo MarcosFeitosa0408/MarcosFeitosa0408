@@ -53,3 +53,10 @@ Based in São Paulo, Brazil, I’m open to Data Analyst and BI Analyst roles. At
 
 - **MBA em Data Analytics, Big Data & Business Intelligence** — UNICID
 - **Análise e Desenvolvimento de Sistemas** — UNICID
+
+## Dias com contribuições
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/MarcosFeitosa0408/MarcosFeitosa0408/output/github-contribution-grid-snake-dark.svg">
+  <img width="100%" alt="Cobrinha percorrendo os dias com contribuições, todos em verde" src="https://raw.githubusercontent.com/MarcosFeitosa0408/MarcosFeitosa0408/output/github-contribution-grid-snake.svg">
+</picture>
