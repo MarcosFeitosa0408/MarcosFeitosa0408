@@ -1,131 +1,55 @@
-# 👋 Hi, I'm Marcos Feitosa
+<h1 align="center">Marcos Feitosa</h1>
+<p align="center"><strong>Analista de Dados | Business Intelligence</strong><br>São Paulo, Brasil</p>
 
 <p align="center">
-  <img src="https://github.com/MarcosFeitosa0408/MarcosFeitosa0408/blob/main/Captura%20de%20tela%202026-03-26%20191949.png" alt="Marcos Feitosa - Data Analyst" width="100%">
+  <a href="https://www.linkedin.com/in/marcosfeitosa-analista/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-102A43?style=for-the-badge"></a>
+  <a href="https://marcosfeitosa-dev.com.br/"><img alt="Portfólio" src="https://img.shields.io/badge/Portf%C3%B3lio-007C91?style=for-the-badge"></a>
+  <a href="mailto:marcosfeitosa.analista@gmail.com"><img alt="Enviar e-mail" src="https://img.shields.io/badge/E--mail-102A43?style=for-the-badge&logo=gmail&logoColor=56E0EF"></a>
 </p>
 
-### 📊 Junior Data Analyst | Power BI • SQL • Python • Excel • ETL • BI
+Na **NerdCell**, desenvolvi painéis para acompanhar **18 indicadores comerciais em 8 lojas**. Meu trabalho envolve integrar dados com SQL, conferir a qualidade das informações e criar dashboards em Power BI para comparar o desempenho das lojas.
 
-📍 São Paulo, Brazil  
-🎯 Seeking opportunities as a **Junior Data Analyst / BI Analyst**
+Busco oportunidades como **Analista de Dados** ou **Analista de BI**. Para conversar sobre uma vaga ou projeto, fale comigo pelo [LinkedIn](https://www.linkedin.com/in/marcosfeitosa-analista/) ou por [e-mail](mailto:marcosfeitosa.analista@gmail.com).
 
----
+<details>
+<summary><strong>English · Data Analyst | Business Intelligence</strong></summary>
 
-## 🚀 About Me
+Based in São Paulo, Brazil, I’m open to Data Analyst and BI Analyst roles. At NerdCell, I built dashboards to track 18 sales KPIs across eight stores. I use SQL to integrate data, Python and Excel to check data quality, and Power BI to compare business performance.
 
-I'm a **Data Analyst** with hands-on experience in **Business Intelligence and Data Analytics**.
+- [Sales dashboard](https://github.com/MarcosFeitosa0408/Projeto-powerbi-dashboard-vendas) — Monthly revenue and unit sales by brand and product.
+- [E-commerce analytics](https://github.com/MarcosFeitosa0408/ecommerce-analytics) — Delivery times, customer ratings and repeat purchases.
+- [Clinic database](https://github.com/MarcosFeitosa0408/clinica-sql-server) — SQL Server queries for attendance, billing and patient retention.
+- [Health analytics](https://github.com/MarcosFeitosa0408/Health-Analytics-Custo-Saude) — Exploratory analysis of healthcare costs.
+- [EDAP](https://github.com/MarcosFeitosa0408/plataforma-analise-dados-edap) — Data validation, transformation and reporting.
 
-I work with **Power BI, SQL Server, Python, Excel, Power Query, DAX, ETL, and Data Quality**, transforming data into insights, KPIs, and solutions that support business decisions.
+**Education** · MBA in Data Analytics, Big Data & Business Intelligence and Systems Analysis and Development at UNICID.
 
-At **NerdCell**, I developed dashboards for a network of **8 stores**, with **18 KPIs**, contributing to approximately **15% sales growth in 3 months**.
+[Portfolio](https://marcosfeitosa-dev.com.br/) · [Contact me on LinkedIn](https://www.linkedin.com/in/marcosfeitosa-analista/)
 
----
-# 🛠️ Technologies
----
+</details>
 
-<p align="center">
-  <img src="https://github.com/MarcosFeitosa0408/MarcosFeitosa0408/blob/main/Captura%20de%20tela%202025-09-01%20011219.png" 
-       alt="Tecnologia - Analyst" 
-       width="100%">
-</p>
+## Projetos em destaque
 
+| Projeto | Pergunta de negócio | Ferramentas e métodos |
+|---|---|---|
+| [Dashboard de vendas](https://github.com/MarcosFeitosa0408/Projeto-powerbi-dashboard-vendas) | Como o faturamento evoluiu mês a mês e quais marcas venderam mais unidades? | Power BI, indicadores comerciais |
+| [E-commerce Analytics](https://github.com/MarcosFeitosa0408/ecommerce-analytics) | Como as avaliações variam com o prazo de entrega? Quais clientes voltam a comprar? | Python, Pandas, segmentação RFM |
+| [Clínica SQL Server](https://github.com/MarcosFeitosa0408/clinica-sql-server) | Como variam as faltas por especialidade e quantos pacientes retornam após a primeira consulta? | T-SQL, CTEs, funções de janela |
+| [Health Analytics](https://github.com/MarcosFeitosa0408/Health-Analytics-Custo-Saude) | Quais características dos beneficiários estão associadas a custos mais altos no plano de saúde? | Python, análise exploratória, regressão linear |
+| [EDAP](https://github.com/MarcosFeitosa0408/plataforma-analise-dados-edap) | Como identificar inconsistências nos dados antes de gerar relatórios? | ETL, validação de dados, dashboards |
 
-   ## 📊 BI & Data Visualization
-   
-Power BI • DAX • KPIs • Dashboards • Data Visualization • Looker Studio
+[Assistir à demonstração do dashboard de vendas no YouTube](https://youtu.be/E64vsx13HKA)
 
-**🗄️ Data & SQL**  
-SQL Server • T-SQL • ETL • Joins • CTEs • Window Functions • Data Modeling • Data Quality
+## Competências técnicas
 
-**🐍 Python**  
-Python • Pandas • NumPy • EDA • Automation
+![Python](https://img.shields.io/badge/Python-102A43?logo=python&logoColor=56E0EF) ![Pandas](https://img.shields.io/badge/Pandas-102A43?logo=pandas&logoColor=56E0EF) ![NumPy](https://img.shields.io/badge/NumPy-102A43?logo=numpy&logoColor=56E0EF) ![Git](https://img.shields.io/badge/Git-102A43?logo=git&logoColor=56E0EF)
 
-**📗 Excel**  
-Advanced Excel • Power Query • Pivot Tables
+- **Business Intelligence** · Power BI, DAX, Power Query, Looker Studio e definição de indicadores.
+- **Bancos de dados** · SQL Server, modelagem relacional, junções e consultas analíticas.
+- **Análise e automação** · Python, Pandas, NumPy, Excel avançado e tabelas dinâmicas.
+- **Qualidade de dados** · Extração, transformação e carga (ETL), validação e tratamento de inconsistências.
 
-**🤖 AI & Tools**  
-AI applied to Data • Git • GitHub • VS Code
-## ⭐ Featured Projects
+## Formação acadêmica
 
-### 🏪 NerdCell — Sales Dashboard
-**Power BI • SQL • Excel • Power Query • Python**
-
-📊 8 stores • 18 KPIs • **+15% sales growth in 3 months**
-
-
----
----
-
-### 🏥 Health Analytics
-**Python • Power BI • EDA • Linear Regression**
-
-📈 Medical cost analysis and executive dashboard development.
-
----
-
-### 🗄️ SQL Server Clinic
-**SQL Server • T-SQL • ETL • Window Functions**
-
-🔎 Data modeling, analytical queries, and data transformation.
-
----
-
-### 🛒 E-commerce Analytics
-**Python • Pandas • EDA • RFM**
-
-📊 Analysis of more than **100K orders** and customer behavior.
-
----
-
-### 🧪 EDAP — Data Quality
-**Python • Pandas • SQL • Power BI • ETL • AI**
-
-🔎 Identification and treatment of data inconsistencies and quality issues.
-
----
-
-## 🎓 Education
-
-🎓 **MBA in Data Analytics, Big Data & Business Intelligence** — UNICID  
-🎓 **Systems Analysis and Development** — UNICID
-
----
-
-## 📜 Certifications
-
-Power BI • Data Analytics • Artificial Intelligence
-
----
-
-## 📈 Currently
-
-🔎 Looking for opportunities as a **Junior Data Analyst / BI Analyst**
-
-🤖 Developing projects with **AI and Multi-Agent Systems applied to Data**
-
-📚 Continuously improving my skills in **SQL, Power BI, Python, Analytics, and AI**
-
----
-
-## 🔗 Let's Connect
-
-💼 [LinkedIn](https://www.linkedin.com/in/marcosfeitosa-analista/)  
-🌐 [Portfolio](https://marcosfeitosa0408.github.io/portfolio/)  
-📧 **marcosfeitosa.analista@gmail.com**
-
-MarcosFeitosa0408/MarcosFeitosa0408 is a ✨ special ✨ repository because its README.md (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
-  
-  # 🏆 For your positioning, I would choose:
-
-  # 🚀 Transforming Data Into Insights. Transforming Insights Into Action.
-  
-    
-  <picture align="center">
-   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/MarcosFeitosa0408/MarcosFeitosa0408/output/github-contribution-grid-snake-dark.svg">
-   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/MarcosFeitosa0408/MarcosFeitosa0408/output/github-contribution-grid-snake-dark.svg">
-   <img align="center" alt="github contribution grid snake animation" src="https://raw.githubusercontent.com/MarcosFeitosa0408/MarcosFeitosa0408/output/github-contribution-grid-snake.svg">
- </picture>
-          
-
+- **MBA em Data Analytics, Big Data & Business Intelligence** — UNICID
+- **Análise e Desenvolvimento de Sistemas** — UNICID
