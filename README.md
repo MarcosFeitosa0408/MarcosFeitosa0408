@@ -1,4 +1,8 @@
 <h1 align="center">Marcos Feitosa</h1>
+
+<p align="center">
+  <img src="./Captura%20de%20tela%202026-03-26%20191949.png" alt="Marcos Feitosa — Analista de Dados" width="100%">
+</p>
 <p align="center"><strong>Analista de Dados | Business Intelligence</strong><br>São Paulo, Brasil</p>
 
 <p align="center">
@@ -41,6 +45,10 @@ Based in São Paulo, Brazil, I’m open to Data Analyst and BI Analyst roles. At
 [Assistir à demonstração do dashboard de vendas no YouTube](https://youtu.be/E64vsx13HKA)
 
 ## Competências técnicas
+
+<p align="center">
+  <img src="./Captura%20de%20tela%202025-09-01%20011219.png" alt="Tecnologias de análise de dados" width="100%">
+</p>
 
 ![Python](https://img.shields.io/badge/Python-102A43?logo=python&logoColor=56E0EF) ![Pandas](https://img.shields.io/badge/Pandas-102A43?logo=pandas&logoColor=56E0EF) ![NumPy](https://img.shields.io/badge/NumPy-102A43?logo=numpy&logoColor=56E0EF) ![Git](https://img.shields.io/badge/Git-102A43?logo=git&logoColor=56E0EF)
 
