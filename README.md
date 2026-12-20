@@ -34,6 +34,14 @@ Based in São Paulo, Brazil, I’m open to Data Analyst and BI Analyst roles. At
 
 ## Projetos em destaque
 
+### [Data Intelligence Studio](./Data-Intelligence-Studio) · Análise de rentabilidade no transporte
+
+Quanto da receita corresponde a entregas concluídas? Desenvolvi uma plataforma para auditar planilhas, investigar prejuízos e comparar margens por produto e região. Na simulação da RotaSul Brasil, **391 operações deficitárias** somam R$ 71.896,23 em perdas, mesmo com margem geral positiva.
+
+[Explorar painel 5.4](https://rotasul-marcos-feitosa-53.swoonyclock35.chatgpt.site) · [Conhecer a versão 5.6 beta](./Data-Intelligence-Studio) · [Conferir cálculos](./Data-Intelligence-Studio/docs/Guia-Studio56.md)
+
+[![Painel RotaSul Brasil 5.6 com dados fictícios, indicadores e filtros](./Data-Intelligence-Studio/painel.jpg)](./Data-Intelligence-Studio)
+
 | Projeto | Pergunta de negócio | Ferramentas e métodos |
 |---|---|---|
 | [Dashboard de vendas](https://github.com/MarcosFeitosa0408/Projeto-powerbi-dashboard-vendas) | Como o faturamento evoluiu mês a mês e quais marcas venderam mais unidades? | Power BI, indicadores comerciais |
